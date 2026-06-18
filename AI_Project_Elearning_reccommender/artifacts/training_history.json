@@ -1,0 +1,9 @@
+[
+  {
+    "epoch": 1.0,
+    "train_loss": -0.014872405057152113,
+    "validation_loss": 3.205200672149658,
+    "mean_batch_reward": 0.2843982328971227,
+    "learning_rate": 0.0
+  }
+]

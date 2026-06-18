@@ -1,0 +1,11 @@
+{
+  "mode": "bert",
+  "model_name": "bert-base-uncased",
+  "max_length": 128,
+  "batch_size": 16,
+  "shape": [
+    320,
+    768
+  ],
+  "fingerprint": "617c15277adeea9aa3b8f7ddedbe5422a7e8095ce0dd51724cc488890433dd0c"
+}

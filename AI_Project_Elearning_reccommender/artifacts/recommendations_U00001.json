@@ -1,0 +1,29 @@
+[
+  {
+    "course_id": "C0063",
+    "title": "Course 63",
+    "category": "Computer Science",
+    "difficulty": "Intermediate",
+    "probability": 0.005154361017048359,
+    "mahalanobis_similarity": 0.1464354544878006,
+    "seen_before": false
+  },
+  {
+    "course_id": "C0294",
+    "title": "Course 294",
+    "category": "Computer Science",
+    "difficulty": "Intermediate",
+    "probability": 0.004913738463073969,
+    "mahalanobis_similarity": 0.1461094319820404,
+    "seen_before": false
+  },
+  {
+    "course_id": "C0305",
+    "title": "Course 305",
+    "category": "Computer Science",
+    "difficulty": "Intermediate",
+    "probability": 0.004882650449872017,
+    "mahalanobis_similarity": 0.14463141560554504,
+    "seen_before": false
+  }
+]
